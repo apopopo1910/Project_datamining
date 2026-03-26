@@ -1,0 +1,806 @@
+@prefix class: <http://example.org/tennis-kb/class/> .
+@prefix ent: <http://example.org/tennis-kb/entity/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema1: <http://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ent:2022_time100_next_event a class:Event ;
+    rdfs:label "2022 TIME100 Next"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:30_under_30_europe_2023_sports_games_event a class:Event ;
+    rdfs:label "30 Under 30 Europe 2023 - Sports & Games"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:6_kings_slam_event a class:Event ;
+    rdfs:label "6 Kings Slam"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q130531439> .
+
+ent:a_centre_court_celebration_event a class:Event ;
+    rdfs:label "A Centre Court Celebration"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:adelaide_international_1_event a class:Event ;
+    rdfs:label "Adelaide international 1"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:adelaide_international_1_men_s_singles_event a class:Event ;
+    rdfs:label "Adelaide International 1 – Men's singles"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:adria_tour_event a class:Event ;
+    rdfs:label "Adria Tour"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q96250619> .
+
+ent:alcaraz_person a class:Person ;
+    rdfs:label "Alcaraz"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24008382> .
+
+ent:alex_de_minaur_person a class:Person ;
+    rdfs:label "Alex de Minaur"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q22958938> .
+
+ent:alexander_zverev_person a class:Person ;
+    rdfs:label "Alexander Zverev"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13990552> .
+
+ent:all_next_gen_final_event a class:Event ;
+    rdfs:label "All-Next Gen Final"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:andre_agassi_person a class:Person ;
+    rdfs:label "Andre Agassi"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7407> .
+
+ent:andy_roddick_person a class:Person ;
+    rdfs:label "Andy Roddick"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54584> .
+
+ent:ao_2025_event a class:Event ;
+    rdfs:label "AO 2025"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:argentina_open_event a class:Event ;
+    rdfs:label "Argentina Open"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24837469> .
+
+ent:atlanta_open_event a class:Event ;
+    rdfs:label "Atlanta Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q299144> .
+
+ent:atp_500_series_event a class:Event ;
+    rdfs:label "ATP 500 Series"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_challenger_event a class:Event ;
+    rdfs:label "ATP Challenger"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_citi_open_event a class:Event ;
+    rdfs:label "ATP Citi Open"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_cup_2020_event a class:Event ;
+    rdfs:label "ATP Cup 2020"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_cup_event a class:Event ;
+    rdfs:label "ATP Cup"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60190867> .
+
+ent:atp_finals_2021_event a class:Event ;
+    rdfs:label "ATP Finals 2021"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_finals_champions_event a class:Event ;
+    rdfs:label "ATP Finals Champions"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_finals_event a class:Event ;
+    rdfs:label "ATP Finals"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q270907> .
+
+ent:atp_finals_results_event a class:Event ;
+    rdfs:label "ATP Finals results"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_finals_singles_champions_event a class:Event ;
+    rdfs:label "ATP Finals Singles Champions"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_masters_1000_event a class:Event ;
+    rdfs:label "ATP Masters 1000"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_masters_1000_qf_event a class:Event ;
+    rdfs:label "ATP Masters 1000 QF"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_masters_1000_sf_event a class:Event ;
+    rdfs:label "ATP Masters 1000 SF"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_masters_event a class:Event ;
+    rdfs:label "ATP Masters"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_masters_series_event a class:Event ;
+    rdfs:label "ATP Masters series"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4535172> .
+
+ent:atp_tour_awards_event a class:Event ;
+    rdfs:label "ATP Tour Awards"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q434468> .
+
+ent:atp_tour_event a class:Event ;
+    rdfs:label "ATP Tour"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q300008> .
+
+ent:atp_tour_finals_event a class:Event ;
+    rdfs:label "ATP Tour Finals"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:atp_world_tour_finals_event a class:Event ;
+    rdfs:label "ATP World Tour Finals"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:aussie_4th_round_event a class:Event ;
+    rdfs:label "Aussie 4th round"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:australia_gpe a class:Place ;
+    rdfs:label "Australia"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q408> .
+
+ent:australian_open_2023_event a class:Event ;
+    rdfs:label "Australian Open 2023"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:australian_open_2025_event a class:Event ;
+    rdfs:label "Australian Open 2025"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:australian_open_2026_event a class:Event ;
+    rdfs:label "Australian Open 2026"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:australian_open_event a class:Event ;
+    rdfs:label "Australian Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60874> .
+
+ent:australian_opens_event a class:Event ;
+    rdfs:label "Australian Opens"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:balearic_golf_championship_event a class:Event ;
+    rdfs:label "Balearic Golf Championship"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:banja_luka_open_event a class:Event ;
+    rdfs:label "Banja Luka Open"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q132044805> .
+
+ent:barcelona_event a class:Event ;
+    rdfs:label "Barcelona"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1492> .
+
+ent:barcelona_gpe a class:Place ;
+    rdfs:label "Barcelona"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1492> .
+
+ent:barcelona_open_event a class:Event ;
+    rdfs:label "Barcelona Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q299163> .
+
+ent:basel_event a class:Event ;
+    rdfs:label "Basel"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q78> .
+
+ent:basel_gpe a class:Place ;
+    rdfs:label "Basel"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q78> .
+
+ent:beijing_event a class:Event ;
+    rdfs:label "Beijing"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q956> .
+
+ent:beijing_olympics_event a class:Event ;
+    rdfs:label "Beijing Olympics"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:bnp_paribas_open_event a class:Event ;
+    rdfs:label "BNP Paribas Open"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:boodles_challenge_event a class:Event ;
+    rdfs:label "Boodles Challenge"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q4942801> .
+
+ent:botic_van_de_zandschulp_person a class:Person ;
+    rdfs:label "Botic van de Zandschulp"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28038578> .
+
+ent:britannica_french_open_event a class:Event ;
+    rdfs:label "Britannica: French Open"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:bronze_event a class:Event ;
+    rdfs:label "Bronze"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q34095> .
+
+ent:canada_masters_event a class:Event ;
+    rdfs:label "Canada Masters"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:canadian_open_event a class:Event ;
+    rdfs:label "Canadian Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q595467> .
+
+ent:career_golden_masters_event a class:Event ;
+    rdfs:label "Career Golden Masters"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q56230268> .
+
+ent:career_grand_slam_event a class:Event ;
+    rdfs:label "Career Grand Slam"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q20747689> .
+
+ent:career_super_slam_event a class:Event ;
+    rdfs:label "Career Super Slam"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:carlos_alcaraz_person a class:Person ;
+    rdfs:label "Carlos Alcaraz"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q85518537> .
+
+ent:casper_ruud_person a class:Person ;
+    rdfs:label "Casper Ruud"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18810082> .
+
+ent:challenger_event a class:Event ;
+    rdfs:label "Challenger"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5068942> .
+
+ent:challenger_oeiras_iii_event a class:Event ;
+    rdfs:label "Challenger Oeiras III"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:champions_dinner_event a class:Event ;
+    rdfs:label "Champions' Dinner"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:championship_event a class:Event ;
+    rdfs:label "Championship"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1079023> .
+
+ent:championships_event a class:Event ;
+    rdfs:label "Championships"@en ;
+    schema1:confidence 8.5e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1079023> .
+
+ent:chennai_open_event a class:Event ;
+    rdfs:label "Chennai Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q113997814> .
+
+ent:china_open_event a class:Event ;
+    rdfs:label "China Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q121702> .
+
+ent:cincinnati_event a class:Event ;
+    rdfs:label "Cincinnati"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q43196> .
+
+ent:cincinnati_gpe a class:Place ;
+    rdfs:label "Cincinnati"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q43196> .
+
+ent:cincinnati_masters_event a class:Event ;
+    rdfs:label "Cincinnati Masters"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:cincinnati_open_event a class:Event ;
+    rdfs:label "Cincinnati Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q461834> .
+
+ent:citi_open_event a class:Event ;
+    rdfs:label "Citi Open"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:citi_open_semifinals_event a class:Event ;
+    rdfs:label "Citi Open Semifinals"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:city_finals_event a class:Event ;
+    rdfs:label "City Finals"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:cologne_double_event a class:Event ;
+    rdfs:label "Cologne Double"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:copa_gerdau_event a class:Event ;
+    rdfs:label "Copa Gerdau"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:cup_event a class:Event ;
+    rdfs:label "Cup"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q81727> .
+
+ent:daniil_medvedev_person a class:Person ;
+    rdfs:label "Daniil Medvedev"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21622022> .
+
+ent:david_ferrer_person a class:Person ;
+    rdfs:label "David Ferrer"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q191476> .
+
+ent:david_nalbandian_person a class:Person ;
+    rdfs:label "David Nalbandian"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q181501> .
+
+ent:davis_cup_event a class:Event ;
+    rdfs:label "Davis Cup"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q132377> .
+
+ent:davis_cup_final_event a class:Event ;
+    rdfs:label "Davis Cup Final"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:davis_cup_finals_event a class:Event ;
+    rdfs:label "Davis Cup Finals"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:davis_cup_qualifiers_event a class:Event ;
+    rdfs:label "Davis Cup Qualifiers"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:del_potro_person a class:Person ;
+    rdfs:label "del Potro"@en ;
+    schema1:confidence 8.5e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180535> .
+
+ent:djokovic_person a class:Person ;
+    rdfs:label "Djokovic"@en ;
+    schema1:confidence 8.5e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5812> .
+
+ent:dominic_thiem_person a class:Person ;
+    rdfs:label "Dominic Thiem"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q88762> .
+
+ent:doubles_event a class:Event ;
+    rdfs:label "Doubles"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1242708> .
+
+ent:dubai_event a class:Event ;
+    rdfs:label "Dubai"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q612> .
+
+ent:dubai_tennis_championships_event a class:Event ;
+    rdfs:label "Dubai Tennis Championships"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q299409> .
+
+ent:erste_bank_open_event a class:Event ;
+    rdfs:label "Erste Bank Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q300007> .
+
+ent:european_16_u_championships_event a class:Event ;
+    rdfs:label "European 16&U Championships"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:european_summer_cups_event a class:Event ;
+    rdfs:label "European Summer Cups"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:federer_person a class:Person ;
+    rdfs:label "Federer"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q16869916> .
+
+ent:fernando_gonz_lez_person a class:Person ;
+    rdfs:label "Fernando González"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q208517> .
+
+ent:fernando_verdasco_person a class:Person ;
+    rdfs:label "Fernando Verdasco"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q191740> .
+
+ent:fifa_world_cup_final_event a class:Event ;
+    rdfs:label "FIFA World Cup Final"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:french_open_event a class:Event ;
+    rdfs:label "French Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q43605> .
+
+ent:ga_l_monfils_person a class:Person ;
+    rdfs:label "Gaël Monfils"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q186429> .
+
+ent:gen_i_person a class:Person ;
+    rdfs:label "Genčić"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:germany_gpe a class:Place ;
+    rdfs:label "Germany"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q183> .
+
+ent:grigor_dimitrov_person a class:Person ;
+    rdfs:label "Grigor Dimitrov"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q337681> .
+
+ent:james_blake_person a class:Person ;
+    rdfs:label "James Blake"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q18529321> .
+
+ent:jannik_sinner_person a class:Person ;
+    rdfs:label "Jannik Sinner"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q54812588> .
+
+ent:ji_lehe_ka_person a class:Person ;
+    rdfs:label "Jiří Lehečka"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q61415365> .
+
+ent:john_isner_person a class:Person ;
+    rdfs:label "John Isner"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q53566> .
+
+ent:john_millman_person a class:Person ;
+    rdfs:label "John Millman"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2152388> .
+
+ent:juan_mart_n_del_potro_person a class:Person ;
+    rdfs:label "Juan Martín del Potro"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q180535> .
+
+ent:kei_nishikori_person a class:Person ;
+    rdfs:label "Kei Nishikori"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q311222> .
+
+ent:laver_cup_event a class:Event ;
+    rdfs:label "Laver Cup"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26694763> .
+
+ent:luk_rosol_person a class:Person ;
+    rdfs:label "Lukáš Rosol"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29059> .
+
+ent:madrid_gpe a class:Place ;
+    rdfs:label "Madrid"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2807> .
+
+ent:marcos_baghdatis_person a class:Person ;
+    rdfs:label "Marcos Baghdatis"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q207084> .
+
+ent:medvedev_person a class:Person ;
+    rdfs:label "Medvedev"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q12796309> .
+
+ent:mercedes_benz_org a class:Organization ;
+    rdfs:label "Mercedes-Benz"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q36008> .
+
+ent:miami_gpe a class:Place ;
+    rdfs:label "Miami"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8652> .
+
+ent:miami_open_event a class:Event ;
+    rdfs:label "Miami Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q431360> .
+
+ent:murray_person a class:Person ;
+    rdfs:label "Murray"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1308329> .
+
+ent:nadal_person a class:Person ;
+    rdfs:label "Nadal"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q19800563> .
+
+ent:nextgenatp_clash_event a class:Event ;
+    rdfs:label "#NextGenATP Clash"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:nike_org a class:Organization ;
+    rdfs:label "Nike"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q483915> .
+
+ent:novak_djokovic_person a class:Person ;
+    rdfs:label "Novak Djokovic"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q5812> .
+
+ent:qatar_open_event a class:Event ;
+    rdfs:label "Qatar Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q299402> .
+
+ent:rafael_nadal_parera_person a class:Person ;
+    rdfs:label "Rafael Nadal Parera"@en ;
+    schema1:confidence 8.5e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10132> .
+
+ent:rafael_nadal_person a class:Person ;
+    rdfs:label "Rafael Nadal"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q10132> .
+
+ent:roddick_person a class:Person ;
+    rdfs:label "Roddick"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q21507328> .
+
+ent:roger_federer_person a class:Person ;
+    rdfs:label "Roger Federer"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1426> .
+
+ent:segovia_gpe a class:Place ;
+    rdfs:label "Segovia"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15684> .
+
+ent:serbia_gpe a class:Place ;
+    rdfs:label "Serbia"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q403> .
+
+ent:sinner_person a class:Person ;
+    rdfs:label "Sinner"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q17573263> .
+
+ent:southeast_asia_loc a class:Place ;
+    rdfs:label "Southeast Asia"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q11708> .
+
+ent:spain_gpe a class:Place ;
+    rdfs:label "Spain"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q29> .
+
+ent:stan_wawrinka_person a class:Person ;
+    rdfs:label "Stan Wawrinka"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193661> .
+
+ent:stefanos_tsitsipas_person a class:Person ;
+    rdfs:label "Stefanos Tsitsipas"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24450982> .
+
+ent:tallon_griekspoor_person a class:Person ;
+    rdfs:label "Tallon Griekspoor"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q28777443> .
+
+ent:the_2021_australian_open_event a class:Event ;
+    rdfs:label "the 2021 Australian Open"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q83629820> .
+
+ent:the_atp_finals_event a class:Event ;
+    rdfs:label "the ATP Finals"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q270907> .
+
+ent:the_australian_open_event a class:Event ;
+    rdfs:label "the Australian Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q60874> .
+
+ent:the_canadian_open_event a class:Event ;
+    rdfs:label "the Canadian Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q595467> .
+
+ent:the_cincinnati_masters_event a class:Event ;
+    rdfs:label "the Cincinnati Masters"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:the_davis_cup_finals_event a class:Event ;
+    rdfs:label "the Davis Cup Finals"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:the_dubai_championships_event a class:Event ;
+    rdfs:label "the Dubai Championships"@en ;
+    rdfs:comment "No confident Wikidata match found; local entity kept."@en .
+
+ent:the_french_open_event a class:Event ;
+    rdfs:label "the French Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q43605> .
+
+ent:the_halle_open_event a class:Event ;
+    rdfs:label "the Halle Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q299454> .
+
+ent:the_hopman_cup_event a class:Event ;
+    rdfs:label "the Hopman Cup"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q331570> .
+
+ent:the_indian_wells_masters_event a class:Event ;
+    rdfs:label "the Indian Wells Masters"@en ;
+    schema1:confidence 7.5e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q7787114> .
+
+ent:the_japan_open_event a class:Event ;
+    rdfs:label "the Japan Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q6145647> .
+
+ent:the_laver_cup_event a class:Event ;
+    rdfs:label "the Laver Cup"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q26694763> .
+
+ent:the_madrid_masters_event a class:Event ;
+    rdfs:label "the Madrid Masters"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q2620358> .
+
+ent:the_madrid_open_event a class:Event ;
+    rdfs:label "the Madrid Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q3111159> .
+
+ent:the_mexican_open_event a class:Event ;
+    rdfs:label "the Mexican Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q299125> .
+
+ent:the_miami_open_event a class:Event ;
+    rdfs:label "the Miami Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q431360> .
+
+ent:the_monte_carlo_masters_event a class:Event ;
+    rdfs:label "the Monte-Carlo Masters"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q459528> .
+
+ent:the_open_sud_de_france_event a class:Event ;
+    rdfs:label "the Open Sud de France"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q8500> .
+
+ent:the_paris_masters_event a class:Event ;
+    rdfs:label "the Paris Masters"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q1230166> .
+
+ent:the_qatar_open_event a class:Event ;
+    rdfs:label "the Qatar Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q299402> .
+
+ent:the_rio_open_event a class:Event ;
+    rdfs:label "the Rio Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q15502507> .
+
+ent:the_shanghai_masters_event a class:Event ;
+    rdfs:label "the Shanghai Masters"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q728085> .
+
+ent:the_swiss_indoors_event a class:Event ;
+    rdfs:label "the Swiss Indoors"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q299174> .
+
+ent:the_united_states_gpe a class:Place ;
+    rdfs:label "the United States"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q30> .
+
+ent:the_us_open_event a class:Event ;
+    rdfs:label "the US Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q123577> .
+
+ent:tom_berdych_person a class:Person ;
+    rdfs:label "Tomáš Berdych"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193665> .
+
+ent:tsitsipas_person a class:Person ;
+    rdfs:label "Tsitsipas"@en ;
+    schema1:confidence 8.5e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q24450982> .
+
+ent:us_open_event a class:Event ;
+    rdfs:label "US Open"@en ;
+    schema1:confidence 9e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q123577> .
+
+ent:wawrinka_person a class:Person ;
+    rdfs:label "Wawrinka"@en ;
+    schema1:confidence 8.5e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q193661> .
+
+ent:wimbledon_event a class:Event ;
+    rdfs:label "Wimbledon"@en ;
+    schema1:confidence 8e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q113112546> .
+
+ent:zverev_person a class:Person ;
+    rdfs:label "Zverev"@en ;
+    schema1:confidence 8.5e-01 ;
+    owl:sameAs <http://www.wikidata.org/entity/Q13990552> .
+

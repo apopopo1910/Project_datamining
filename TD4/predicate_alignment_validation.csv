@@ -1,0 +1,29 @@
+private_predicate,private_predicate_uri,suggested_candidate_uri,suggested_candidate_label,suggested_alignment_type,validated,notes
+appoint,http://example.org/tennis-kb/relation/appoint,http://www.wikidata.org/entity/P748,appointed by,equivalentProperty,False,text_query
+defend,http://example.org/tennis-kb/relation/defend,http://www.wikidata.org/entity/P1591,defendant,equivalentProperty,False,text_query
+describe,http://example.org/tennis-kb/relation/describe,http://www.wikidata.org/entity/P973,described at URL,equivalentProperty,False,text_query
+face,http://example.org/tennis-kb/relation/face,,,review_needed,False,no candidate found automatically
+hold across,http://example.org/tennis-kb/relation/holdAcross,,,review_needed,False,no candidate found automatically
+lead,http://example.org/tennis-kb/relation/lead,http://www.wikidata.org/entity/P1918,altered regulation leads to,equivalentProperty,False,text_query
+loseTo,http://example.org/tennis-kb/relation/loseto,,,review_needed,False,no candidate found automatically
+moveTo,http://example.org/tennis-kb/relation/moveto,,,review_needed,False,no candidate found automatically
+named,http://example.org/tennis-kb/relation/named,http://www.wikidata.org/entity/P732,BGS Lexicon of Named Rock Units ID,equivalentProperty,False,text_query
+play,http://example.org/tennis-kb/relation/play,http://www.wikidata.org/entity/P413,position played on team / speciality,equivalentProperty,False,text_query
+push,http://example.org/tennis-kb/relation/push,http://www.wikidata.org/entity/P12715,Pushkin Museum artist ID,equivalentProperty,False,text_query
+rank,http://example.org/tennis-kb/relation/rank,http://www.wikidata.org/entity/P410,"military, police or special rank",equivalentProperty,False,text_query
+reach,http://example.org/tennis-kb/relation/reach,http://www.wikidata.org/entity/P4690,Oireachtas member ID,equivalentProperty,False,text_query
+represent,http://example.org/tennis-kb/relation/represent,http://www.wikidata.org/entity/P210,party chief representative,equivalentProperty,False,text_query
+returnTo,http://example.org/tennis-kb/relation/returnto,,,review_needed,False,no candidate found automatically
+saveAt,http://example.org/tennis-kb/relation/saveat,,,review_needed,False,no candidate found automatically
+seededAt,http://example.org/tennis-kb/relation/seededat,,,review_needed,False,no candidate found automatically
+signWith,http://example.org/tennis-kb/relation/signwith,,,review_needed,False,no candidate found automatically
+sponsoredBy,http://example.org/tennis-kb/relation/sponsoredby,,,review_needed,False,no candidate found automatically
+suffer,http://example.org/tennis-kb/relation/suffer,,,review_needed,False,no candidate found automatically
+take in,http://example.org/tennis-kb/relation/takeIn,,,review_needed,False,no candidate found automatically
+upset,http://example.org/tennis-kb/relation/upset,,,review_needed,False,no candidate found automatically
+was call,http://example.org/tennis-kb/relation/wasCall,,,review_needed,False,no candidate found automatically
+was defeat at,http://example.org/tennis-kb/relation/wasDefeatAt,,,review_needed,False,no candidate found automatically
+win,http://example.org/tennis-kb/relation/win,,,review_needed,False,no candidate found automatically
+withdraw at,http://example.org/tennis-kb/relation/withdrawAt,,,review_needed,False,no candidate found automatically
+withdrawFrom,http://example.org/tennis-kb/relation/withdrawfrom,,,review_needed,False,no candidate found automatically
+workWith,http://example.org/tennis-kb/relation/workwith,,,review_needed,False,no candidate found automatically

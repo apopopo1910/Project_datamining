@@ -1,0 +1,4 @@
+stage,triples,entities,relations
+initial_private_kb,21524,4188,57
+expanded_kb,27342,8464,292
+cleaned_for_kge,10672,8464,287

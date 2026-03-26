@@ -1,0 +1,426 @@
+@prefix class: <http://example.org/tennis-kb/class/> .
+@prefix ent: <http://example.org/tennis-kb/entity/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rel: <http://example.org/tennis-kb/relation/> .
+@prefix schema1: <http://schema.org/> .
+
+class:DateExpression a owl:Class ;
+    rdfs:label "DateExpression"@en ;
+    rdfs:subClassOf class:Entity .
+
+class:Organization a owl:Class ;
+    rdfs:label "Organization"@en ;
+    rdfs:subClassOf class:Entity .
+
+class:Place a owl:Class ;
+    rdfs:label "Place"@en ;
+    rdfs:subClassOf class:Entity .
+
+ent:2022_time100_next_event a class:Event ;
+    rdfs:label "2022 TIME100 Next"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:30_under_30_europe_2023_sports_games_event a class:Event ;
+    rdfs:label "30 Under 30 Europe 2023 - Sports & Games"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:a_centre_court_celebration_event a class:Event ;
+    rdfs:label "A Centre Court Celebration"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:adelaide_international_1_event a class:Event ;
+    rdfs:label "Adelaide international 1"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:adelaide_international_1_men_s_singles_event a class:Event ;
+    rdfs:label "Adelaide International 1 – Men's singles"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:all_next_gen_final_event a class:Event ;
+    rdfs:label "All-Next Gen Final"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:ao_2025_event a class:Event ;
+    rdfs:label "AO 2025"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_500_series_event a class:Event ;
+    rdfs:label "ATP 500 Series"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_challenger_event a class:Event ;
+    rdfs:label "ATP Challenger"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_citi_open_event a class:Event ;
+    rdfs:label "ATP Citi Open"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_cup_2020_event a class:Event ;
+    rdfs:label "ATP Cup 2020"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_finals_2021_event a class:Event ;
+    rdfs:label "ATP Finals 2021"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_finals_champions_event a class:Event ;
+    rdfs:label "ATP Finals Champions"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_finals_results_event a class:Event ;
+    rdfs:label "ATP Finals results"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_finals_singles_champions_event a class:Event ;
+    rdfs:label "ATP Finals Singles Champions"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_masters_1000_event a class:Event ;
+    rdfs:label "ATP Masters 1000"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_masters_1000_qf_event a class:Event ;
+    rdfs:label "ATP Masters 1000 QF"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_masters_1000_sf_event a class:Event ;
+    rdfs:label "ATP Masters 1000 SF"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_masters_event a class:Event ;
+    rdfs:label "ATP Masters"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_tour_finals_event a class:Event ;
+    rdfs:label "ATP Tour Finals"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:atp_world_tour_finals_event a class:Event ;
+    rdfs:label "ATP World Tour Finals"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:aussie_4th_round_event a class:Event ;
+    rdfs:label "Aussie 4th round"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:australian_open_2023_event a class:Event ;
+    rdfs:label "Australian Open 2023"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:australian_open_2025_event a class:Event ;
+    rdfs:label "Australian Open 2025"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:australian_open_2026_event a class:Event ;
+    rdfs:label "Australian Open 2026"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:australian_opens_event a class:Event ;
+    rdfs:label "Australian Opens"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:balearic_golf_championship_event a class:Event ;
+    rdfs:label "Balearic Golf Championship"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:beijing_olympics_event a class:Event ;
+    rdfs:label "Beijing Olympics"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:bnp_paribas_open_event a class:Event ;
+    rdfs:label "BNP Paribas Open"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:britannica_french_open_event a class:Event ;
+    rdfs:label "Britannica: French Open"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:canada_masters_event a class:Event ;
+    rdfs:label "Canada Masters"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:career_super_slam_event a class:Event ;
+    rdfs:label "Career Super Slam"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:challenger_oeiras_iii_event a class:Event ;
+    rdfs:label "Challenger Oeiras III"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:champions_dinner_event a class:Event ;
+    rdfs:label "Champions' Dinner"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:cincinnati_masters_event a class:Event ;
+    rdfs:label "Cincinnati Masters"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:citi_open_event a class:Event ;
+    rdfs:label "Citi Open"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:citi_open_semifinals_event a class:Event ;
+    rdfs:label "Citi Open Semifinals"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:city_finals_event a class:Event ;
+    rdfs:label "City Finals"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:cologne_double_event a class:Event ;
+    rdfs:label "Cologne Double"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:copa_gerdau_event a class:Event ;
+    rdfs:label "Copa Gerdau"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:davis_cup_final_event a class:Event ;
+    rdfs:label "Davis Cup Final"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:davis_cup_finals_event a class:Event ;
+    rdfs:label "Davis Cup Finals"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:davis_cup_qualifiers_event a class:Event ;
+    rdfs:label "Davis Cup Qualifiers"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:european_16_u_championships_event a class:Event ;
+    rdfs:label "European 16&U Championships"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:european_summer_cups_event a class:Event ;
+    rdfs:label "European Summer Cups"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:fifa_world_cup_final_event a class:Event ;
+    rdfs:label "FIFA World Cup Final"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:gen_i_person a class:Person ;
+    rdfs:label "Genčić"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:nextgenatp_clash_event a class:Event ;
+    rdfs:label "#NextGenATP Clash"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:the_cincinnati_masters_event a class:Event ;
+    rdfs:label "the Cincinnati Masters"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:the_davis_cup_finals_event a class:Event ;
+    rdfs:label "the Davis Cup Finals"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+ent:the_dubai_championships_event a class:Event ;
+    rdfs:label "the Dubai Championships"@en ;
+    rdfs:comment "Local entity defined in the private ontology."@en .
+
+rel:appoint a owl:ObjectProperty ;
+    rdfs:label "appoint"@en ;
+    schema1:name "appoint"@en .
+
+rel:becomeAt a owl:ObjectProperty ;
+    rdfs:label "becomeAt"@en ;
+    schema1:name "become at"@en .
+
+rel:begin a owl:ObjectProperty ;
+    rdfs:label "begin"@en ;
+    schema1:name "begin"@en .
+
+rel:bornin a owl:ObjectProperty ;
+    rdfs:label "bornin"@en ;
+    schema1:name "bornIn"@en .
+
+rel:bornto a owl:ObjectProperty ;
+    rdfs:label "bornto"@en ;
+    schema1:name "bornTo"@en .
+
+rel:captureAt a owl:ObjectProperty ;
+    rdfs:label "captureAt"@en ;
+    schema1:name "capture at"@en .
+
+rel:comparedto a owl:ObjectProperty ;
+    rdfs:label "comparedto"@en ;
+    schema1:name "comparedTo"@en .
+
+rel:competeIn a owl:ObjectProperty ;
+    rdfs:label "competeIn"@en ;
+    schema1:name "compete in"@en .
+
+rel:creditedto a owl:ObjectProperty ;
+    rdfs:label "creditedto"@en ;
+    schema1:name "creditedTo"@en .
+
+rel:defeat a owl:ObjectProperty ;
+    rdfs:label "defeat"@en ;
+    schema1:name "defeat"@en .
+
+rel:defend a owl:ObjectProperty ;
+    rdfs:label "defend"@en ;
+    schema1:name "defend"@en .
+
+rel:describe a owl:ObjectProperty ;
+    rdfs:label "describe"@en ;
+    schema1:name "describe"@en .
+
+rel:endAt a owl:ObjectProperty ;
+    rdfs:label "endAt"@en ;
+    schema1:name "end at"@en .
+
+rel:face a owl:ObjectProperty ;
+    rdfs:label "face"@en ;
+    schema1:name "face"@en .
+
+rel:holdAcross a owl:ObjectProperty ;
+    rdfs:label "holdAcross"@en ;
+    schema1:name "hold across"@en .
+
+rel:joinWith a owl:ObjectProperty ;
+    rdfs:label "joinWith"@en ;
+    schema1:name "join with"@en .
+
+rel:lead a owl:ObjectProperty ;
+    rdfs:label "lead"@en ;
+    schema1:name "lead"@en .
+
+rel:loseIn a owl:ObjectProperty ;
+    rdfs:label "loseIn"@en ;
+    schema1:name "lose in"@en .
+
+rel:loseto a owl:ObjectProperty ;
+    rdfs:label "loseto"@en ;
+    schema1:name "loseTo"@en .
+
+rel:makeIn a owl:ObjectProperty ;
+    rdfs:label "makeIn"@en ;
+    schema1:name "make in"@en .
+
+rel:moveto a owl:ObjectProperty ;
+    rdfs:label "moveto"@en ;
+    schema1:name "moveTo"@en .
+
+rel:named a owl:ObjectProperty ;
+    rdfs:label "named"@en ;
+    schema1:name "named"@en .
+
+rel:participatein a owl:ObjectProperty ;
+    rdfs:label "participatein"@en ;
+    schema1:name "participateIn"@en .
+
+rel:play a owl:ObjectProperty ;
+    rdfs:label "play"@en ;
+    schema1:name "play"@en .
+
+rel:push a owl:ObjectProperty ;
+    rdfs:label "push"@en ;
+    schema1:name "push"@en .
+
+rel:qualifyfor a owl:ObjectProperty ;
+    rdfs:label "qualifyfor"@en ;
+    schema1:name "qualifyFor"@en .
+
+rel:rank a owl:ObjectProperty ;
+    rdfs:label "rank"@en ;
+    schema1:name "rank"@en .
+
+rel:reach a owl:ObjectProperty ;
+    rdfs:label "reach"@en ;
+    schema1:name "reach"@en .
+
+rel:receivefrom a owl:ObjectProperty ;
+    rdfs:label "receivefrom"@en ;
+    schema1:name "receiveFrom"@en .
+
+rel:represent a owl:ObjectProperty ;
+    rdfs:label "represent"@en ;
+    schema1:name "represent"@en .
+
+rel:representAt a owl:ObjectProperty ;
+    rdfs:label "representAt"@en ;
+    schema1:name "represent at"@en .
+
+rel:representIn a owl:ObjectProperty ;
+    rdfs:label "representIn"@en ;
+    schema1:name "represent in"@en .
+
+rel:retireAt a owl:ObjectProperty ;
+    rdfs:label "retireAt"@en ;
+    schema1:name "retire at"@en .
+
+rel:returnAt a owl:ObjectProperty ;
+    rdfs:label "returnAt"@en ;
+    schema1:name "return at"@en .
+
+rel:returnto a owl:ObjectProperty ;
+    rdfs:label "returnto"@en ;
+    schema1:name "returnTo"@en .
+
+rel:saveat a owl:ObjectProperty ;
+    rdfs:label "saveat"@en ;
+    schema1:name "saveAt"@en .
+
+rel:seededat a owl:ObjectProperty ;
+    rdfs:label "seededat"@en ;
+    schema1:name "seededAt"@en .
+
+rel:signwith a owl:ObjectProperty ;
+    rdfs:label "signwith"@en ;
+    schema1:name "signWith"@en .
+
+rel:sponsoredby a owl:ObjectProperty ;
+    rdfs:label "sponsoredby"@en ;
+    schema1:name "sponsoredBy"@en .
+
+rel:suffer a owl:ObjectProperty ;
+    rdfs:label "suffer"@en ;
+    schema1:name "suffer"@en .
+
+rel:takeIn a owl:ObjectProperty ;
+    rdfs:label "takeIn"@en ;
+    schema1:name "take in"@en .
+
+rel:upset a owl:ObjectProperty ;
+    rdfs:label "upset"@en ;
+    schema1:name "upset"@en .
+
+rel:wasCall a owl:ObjectProperty ;
+    rdfs:label "wasCall"@en ;
+    schema1:name "was call"@en .
+
+rel:wasDefeatAt a owl:ObjectProperty ;
+    rdfs:label "wasDefeatAt"@en ;
+    schema1:name "was defeat at"@en .
+
+rel:win a owl:ObjectProperty ;
+    rdfs:label "win"@en ;
+    schema1:name "win"@en .
+
+rel:withdrawAt a owl:ObjectProperty ;
+    rdfs:label "withdrawAt"@en ;
+    schema1:name "withdraw at"@en .
+
+rel:withdrawfrom a owl:ObjectProperty ;
+    rdfs:label "withdrawfrom"@en ;
+    schema1:name "withdrawFrom"@en .
+
+rel:workwith a owl:ObjectProperty ;
+    rdfs:label "workwith"@en ;
+    schema1:name "workWith"@en .
+
+class:Person a owl:Class ;
+    rdfs:label "Person"@en ;
+    rdfs:subClassOf class:Entity .
+
+class:Entity a owl:Class ;
+    rdfs:label "Entity"@en .
+
+class:Event a owl:Class ;
+    rdfs:label "Event"@en ;
+    rdfs:subClassOf class:Entity .
+

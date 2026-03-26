@@ -1,0 +1,171 @@
+private_entity,label,ner_label,external_uri,external_label,confidence,status,source_url
+http://example.org/tennis-kb/entity/nadal_person,Nadal,PERSON,http://www.wikidata.org/entity/Q19800563,Nadal,0.8,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/federer_person,Federer,PERSON,http://www.wikidata.org/entity/Q16869916,Federer,0.8,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/djokovic_person,Djokovic,PERSON,http://www.wikidata.org/entity/Q5812,Novak Djokovic,0.85,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/alcaraz_person,Alcaraz,PERSON,http://www.wikidata.org/entity/Q24008382,Alcaraz,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/zverev_person,Zverev,PERSON,http://www.wikidata.org/entity/Q13990552,Alexander Zverev,0.85,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/sinner_person,Sinner,PERSON,http://www.wikidata.org/entity/Q17573263,sinner,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_australian_open_event,the Australian Open,EVENT,http://www.wikidata.org/entity/Q60874,Australian Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/wimbledon_event,Wimbledon,EVENT,http://www.wikidata.org/entity/Q113112546,Wimbledon,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_us_open_event,the US Open,EVENT,http://www.wikidata.org/entity/Q123577,US Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_french_open_event,the French Open,EVENT,http://www.wikidata.org/entity/Q43605,French Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/novak_djokovic_person,Novak Djokovic,PERSON,http://www.wikidata.org/entity/Q5812,Novak Djokovic,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_atp_finals_event,the ATP Finals,EVENT,http://www.wikidata.org/entity/Q270907,ATP Finals,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/murray_person,Murray,PERSON,http://www.wikidata.org/entity/Q1308329,Murray,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/spain_gpe,Spain,GPE,http://www.wikidata.org/entity/Q29,Spain,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/germany_gpe,Germany,GPE,http://www.wikidata.org/entity/Q183,Germany,0.9,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/alexander_zverev_person,Alexander Zverev,PERSON,http://www.wikidata.org/entity/Q13990552,Alexander Zverev,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/australian_open_event,Australian Open,EVENT,http://www.wikidata.org/entity/Q60874,Australian Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/french_open_event,French Open,EVENT,http://www.wikidata.org/entity/Q43605,French Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_qatar_open_event,the Qatar Open,EVENT,http://www.wikidata.org/entity/Q299402,Qatar Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_dubai_championships_event,the Dubai Championships,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/the_madrid_open_event,the Madrid Open,EVENT,http://www.wikidata.org/entity/Q3111159,Madrid Open,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/the_mexican_open_event,the Mexican Open,EVENT,http://www.wikidata.org/entity/Q299125,Mexican Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_paris_masters_event,the Paris Masters,EVENT,http://www.wikidata.org/entity/Q1230166,Paris Masters,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/daniil_medvedev_person,Daniil Medvedev,PERSON,http://www.wikidata.org/entity/Q21622022,Daniil Medvedev,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/juan_mart_n_del_potro_person,Juan Martín del Potro,PERSON,http://www.wikidata.org/entity/Q180535,Juan Martín del Potro,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/roger_federer_person,Roger Federer,PERSON,http://www.wikidata.org/entity/Q1426,Roger Federer,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/stefanos_tsitsipas_person,Stefanos Tsitsipas,PERSON,http://www.wikidata.org/entity/Q24450982,Stefanos Tsitsipas,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/wawrinka_person,Wawrinka,PERSON,http://www.wikidata.org/entity/Q193661,Stan Wawrinka,0.85,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/us_open_event,US Open,EVENT,http://www.wikidata.org/entity/Q123577,US Open,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/the_indian_wells_masters_event,the Indian Wells Masters,EVENT,http://www.wikidata.org/entity/Q7787114,ATP Indian Wells Masters,0.75,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/the_swiss_indoors_event,the Swiss Indoors,EVENT,http://www.wikidata.org/entity/Q299174,Swiss Indoors,0.9,aligned,https://en.wikipedia.org/wiki/Roger_Federer
+http://example.org/tennis-kb/entity/barcelona_gpe,Barcelona,GPE,http://www.wikidata.org/entity/Q1492,Barcelona,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/madrid_gpe,Madrid,GPE,http://www.wikidata.org/entity/Q2807,Madrid,0.8,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/serbia_gpe,Serbia,GPE,http://www.wikidata.org/entity/Q403,Serbia,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/andy_roddick_person,Andy Roddick,PERSON,http://www.wikidata.org/entity/Q54584,Andy Roddick,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/david_nalbandian_person,David Nalbandian,PERSON,http://www.wikidata.org/entity/Q181501,David Nalbandian,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/jannik_sinner_person,Jannik Sinner,PERSON,http://www.wikidata.org/entity/Q54812588,Jannik Sinner,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/tom_berdych_person,Tomáš Berdych,PERSON,http://www.wikidata.org/entity/Q193665,Tomáš Berdych,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/del_potro_person,del Potro,PERSON,http://www.wikidata.org/entity/Q180535,Juan Martín del Potro,0.85,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/atp_finals_event,ATP Finals,EVENT,http://www.wikidata.org/entity/Q270907,ATP Finals,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/the_cincinnati_masters_event,the Cincinnati Masters,EVENT,http://www.wikidata.org/entity/Q461834,Cincinnati Open,0.6,review,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/the_hopman_cup_event,the Hopman Cup,EVENT,http://www.wikidata.org/entity/Q331570,Hopman Cup,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/the_japan_open_event,the Japan Open,EVENT,http://www.wikidata.org/entity/Q6145647,Japan Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_laver_cup_event,the Laver Cup,EVENT,http://www.wikidata.org/entity/Q26694763,Laver Cup,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/the_miami_open_event,the Miami Open,EVENT,http://www.wikidata.org/entity/Q431360,Miami Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_monte_carlo_masters_event,the Monte-Carlo Masters,EVENT,http://www.wikidata.org/entity/Q459528,Monte-Carlo Masters,0.9,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/the_rio_open_event,the Rio Open,EVENT,http://www.wikidata.org/entity/Q15502507,Rio Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/miami_gpe,Miami,GPE,http://www.wikidata.org/entity/Q8652,Miami,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_united_states_gpe,the United States,GPE,http://www.wikidata.org/entity/Q30,United States,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/alex_de_minaur_person,Alex de Minaur,PERSON,http://www.wikidata.org/entity/Q22958938,Alex de Minaur,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/andre_agassi_person,Andre Agassi,PERSON,http://www.wikidata.org/entity/Q7407,Andre Agassi,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/botic_van_de_zandschulp_person,Botic van de Zandschulp,PERSON,http://www.wikidata.org/entity/Q28038578,Botic van de Zandschulp,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/carlos_alcaraz_person,Carlos Alcaraz,PERSON,http://www.wikidata.org/entity/Q85518537,Carlos Alcaraz,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/casper_ruud_person,Casper Ruud,PERSON,http://www.wikidata.org/entity/Q18810082,Casper Ruud,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/david_ferrer_person,David Ferrer,PERSON,http://www.wikidata.org/entity/Q191476,David Ferrer,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/fernando_verdasco_person,Fernando Verdasco,PERSON,http://www.wikidata.org/entity/Q191740,Fernando Verdasco,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/grigor_dimitrov_person,Grigor Dimitrov,PERSON,http://www.wikidata.org/entity/Q337681,Grigor Dimitrov,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/john_isner_person,John Isner,PERSON,http://www.wikidata.org/entity/Q53566,John Isner,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/rafael_nadal_person,Rafael Nadal,PERSON,http://www.wikidata.org/entity/Q10132,Rafael Nadal,0.9,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/laver_cup_event,Laver Cup,EVENT,http://www.wikidata.org/entity/Q26694763,Laver Cup,0.9,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/miami_open_event,Miami Open,EVENT,http://www.wikidata.org/entity/Q431360,Miami Open,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/qatar_open_event,Qatar Open,EVENT,http://www.wikidata.org/entity/Q299402,Qatar Open,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/the_2021_australian_open_event,the 2021 Australian Open,EVENT,http://www.wikidata.org/entity/Q83629820,2021 Australian Open,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/the_canadian_open_event,the Canadian Open,EVENT,http://www.wikidata.org/entity/Q595467,Canadian Open,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/the_davis_cup_finals_event,the Davis Cup Finals,EVENT,http://www.wikidata.org/entity/Q61732131,2019 Davis Cup Finals,0.6,review,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/the_halle_open_event,the Halle Open,EVENT,http://www.wikidata.org/entity/Q299454,Halle Open,0.9,aligned,https://en.wikipedia.org/wiki/Roger_Federer
+http://example.org/tennis-kb/entity/the_madrid_masters_event,the Madrid Masters,EVENT,http://www.wikidata.org/entity/Q2620358,Madrid Masters,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/the_open_sud_de_france_event,the Open Sud de France,EVENT,http://www.wikidata.org/entity/Q8500,Open Sud de France,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/the_shanghai_masters_event,the Shanghai Masters,EVENT,http://www.wikidata.org/entity/Q728085,Shanghai Masters,0.9,aligned,https://en.wikipedia.org/wiki/Roger_Federer
+http://example.org/tennis-kb/entity/australia_gpe,Australia,GPE,http://www.wikidata.org/entity/Q408,Australia,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/basel_gpe,Basel,GPE,http://www.wikidata.org/entity/Q78,Basel,0.9,aligned,https://en.wikipedia.org/wiki/Roger_Federer
+http://example.org/tennis-kb/entity/cincinnati_gpe,Cincinnati,GPE,http://www.wikidata.org/entity/Q43196,Cincinnati,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/segovia_gpe,Segovia,GPE,http://www.wikidata.org/entity/Q15684,Segovia,0.8,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/southeast_asia_loc,Southeast Asia,LOC,http://www.wikidata.org/entity/Q11708,Southeast Asia,0.8,aligned,https://en.wikipedia.org/wiki/Wimbledon_Championships
+http://example.org/tennis-kb/entity/mercedes_benz_org,Mercedes-Benz,ORG,http://www.wikidata.org/entity/Q36008,Mercedes-Benz,0.8,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/nike_org,Nike,ORG,http://www.wikidata.org/entity/Q483915,Nike,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/dominic_thiem_person,Dominic Thiem,PERSON,http://www.wikidata.org/entity/Q88762,Dominic Thiem,0.9,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/fernando_gonz_lez_person,Fernando González,PERSON,http://www.wikidata.org/entity/Q208517,Fernando González,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/ga_l_monfils_person,Gaël Monfils,PERSON,http://www.wikidata.org/entity/Q186429,Gaël Monfils,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/gen_i_person,Genčić,PERSON,http://www.wikidata.org/entity/Q16084104,Genčić`s family house,0.6,review,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/james_blake_person,James Blake,PERSON,http://www.wikidata.org/entity/Q18529321,James Blake,0.8,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/ji_lehe_ka_person,Jiří Lehečka,PERSON,http://www.wikidata.org/entity/Q61415365,Jiří Lehečka,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/john_millman_person,John Millman,PERSON,http://www.wikidata.org/entity/Q2152388,John Millman,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/kei_nishikori_person,Kei Nishikori,PERSON,http://www.wikidata.org/entity/Q311222,Kei Nishikori,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/luk_rosol_person,Lukáš Rosol,PERSON,http://www.wikidata.org/entity/Q29059,Lukáš Rosol,0.9,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/marcos_baghdatis_person,Marcos Baghdatis,PERSON,http://www.wikidata.org/entity/Q207084,Marcos Baghdatis,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/medvedev_person,Medvedev,PERSON,http://www.wikidata.org/entity/Q12796309,Medvedev,0.8,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/rafael_nadal_parera_person,Rafael Nadal Parera,PERSON,http://www.wikidata.org/entity/Q10132,Rafael Nadal,0.85,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/roddick_person,Roddick,PERSON,http://www.wikidata.org/entity/Q21507328,Roddick,0.8,aligned,https://en.wikipedia.org/wiki/Roger_Federer
+http://example.org/tennis-kb/entity/stan_wawrinka_person,Stan Wawrinka,PERSON,http://www.wikidata.org/entity/Q193661,Stan Wawrinka,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/tallon_griekspoor_person,Tallon Griekspoor,PERSON,http://www.wikidata.org/entity/Q28777443,Tallon Griekspoor,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/tsitsipas_person,Tsitsipas,PERSON,http://www.wikidata.org/entity/Q24450982,Stefanos Tsitsipas,0.85,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/nextgenatp_clash_event,#NextGenATP Clash,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/2022_time100_next_event,2022 TIME100 Next,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/30_under_30_europe_2023_sports_games_event,30 Under 30 Europe 2023 - Sports & Games,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/6_kings_slam_event,6 Kings Slam,EVENT,http://www.wikidata.org/entity/Q130531439,6 Kings Slam,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/a_centre_court_celebration_event,A Centre Court Celebration,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Wimbledon_Championships
+http://example.org/tennis-kb/entity/ao_2025_event,AO 2025,EVENT,http://www.wikidata.org/entity/Q124154946,2025 Australian Open,0.5,review,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/atp_500_series_event,ATP 500 Series,EVENT,http://www.wikidata.org/entity/Q300018,ATP World Tour 500 series,0.6,review,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/atp_challenger_event,ATP Challenger,EVENT,http://www.wikidata.org/entity/Q299345,ATP Challenger Tour,0.7,review,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/atp_citi_open_event,ATP Citi Open,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/atp_cup_event,ATP Cup,EVENT,http://www.wikidata.org/entity/Q60190867,ATP Cup,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/atp_cup_2020_event,ATP Cup 2020,EVENT,http://www.wikidata.org/entity/Q66086613,2020 ATP Cup,0.6,review,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/atp_finals_2021_event,ATP Finals 2021,EVENT,http://www.wikidata.org/entity/Q104873805,2021 ATP Finals,0.6,review,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/atp_finals_champions_event,ATP Finals Champions,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/atp_finals_singles_champions_event,ATP Finals Singles Champions,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/atp_finals_results_event,ATP Finals results,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/atp_masters_event,ATP Masters,EVENT,http://www.wikidata.org/entity/Q4535172,ATP Masters Series,0.7,review,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/atp_masters_1000_event,ATP Masters 1000,EVENT,http://www.wikidata.org/entity/Q300029,ATP Tour Masters 1000,0.6,review,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/atp_masters_1000_qf_event,ATP Masters 1000 QF,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/atp_masters_1000_sf_event,ATP Masters 1000 SF,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/atp_masters_series_event,ATP Masters series,EVENT,http://www.wikidata.org/entity/Q4535172,ATP Masters Series,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/atp_tour_event,ATP Tour,EVENT,http://www.wikidata.org/entity/Q300008,ATP Tour,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/atp_tour_awards_event,ATP Tour Awards,EVENT,http://www.wikidata.org/entity/Q434468,ATP Tour Awards,0.8,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/atp_tour_finals_event,ATP Tour Finals,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/atp_world_tour_finals_event,ATP World Tour Finals,EVENT,http://www.wikidata.org/entity/Q2819552,2013 ATP World Tour Finals,0.7,review,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/adelaide_international_1_men_s_singles_event,Adelaide International 1 – Men's singles,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/adelaide_international_1_event,Adelaide international 1,EVENT,http://www.wikidata.org/entity/Q115643708,2023 Adelaide International 1,0.7,review,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/adria_tour_event,Adria Tour,EVENT,http://www.wikidata.org/entity/Q96250619,Adria Tour,0.9,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/all_next_gen_final_event,All-Next Gen Final,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/argentina_open_event,Argentina Open,EVENT,http://www.wikidata.org/entity/Q24837469,Argentina Open,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/atlanta_open_event,Atlanta Open,EVENT,http://www.wikidata.org/entity/Q299144,Atlanta Open,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/aussie_4th_round_event,Aussie 4th round,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/australian_open_2023_event,Australian Open 2023,EVENT,http://www.wikidata.org/entity/Q110487791,2023 Australian Open,0.5,review,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/australian_open_2025_event,Australian Open 2025,EVENT,http://www.wikidata.org/entity/Q124154946,2025 Australian Open,0.5,review,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/australian_open_2026_event,Australian Open 2026,EVENT,http://www.wikidata.org/entity/Q131917667,2026 Australian Open,0.5,review,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/australian_opens_event,Australian Opens,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/bnp_paribas_open_event,BNP Paribas Open,EVENT,http://www.wikidata.org/entity/Q28796216,2017 BNP Paribas Open,0.7,review,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/balearic_golf_championship_event,Balearic Golf Championship,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/banja_luka_open_event,Banja Luka Open,EVENT,http://www.wikidata.org/entity/Q132044805,Banja Luka Open,0.8,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/barcelona_event,Barcelona,EVENT,http://www.wikidata.org/entity/Q1492,Barcelona,0.8,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/barcelona_open_event,Barcelona Open,EVENT,http://www.wikidata.org/entity/Q299163,Barcelona Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/basel_event,Basel,EVENT,http://www.wikidata.org/entity/Q78,Basel,0.8,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/beijing_event,Beijing,EVENT,http://www.wikidata.org/entity/Q956,Beijing,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/beijing_olympics_event,Beijing Olympics,EVENT,http://www.wikidata.org/entity/Q57176052,Beijing Olympics as an aerosol field experiment,0.6,review,https://en.wikipedia.org/wiki/Roger_Federer
+http://example.org/tennis-kb/entity/boodles_challenge_event,Boodles Challenge,EVENT,http://www.wikidata.org/entity/Q4942801,Boodles Challenge,0.9,aligned,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/britannica_french_open_event,Britannica: French Open,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/French_Open
+http://example.org/tennis-kb/entity/bronze_event,Bronze,EVENT,http://www.wikidata.org/entity/Q34095,bronze,0.8,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/canada_masters_event,Canada Masters,EVENT,http://www.wikidata.org/entity/Q595467,Canadian Open,0.6,review,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/canadian_open_event,Canadian Open,EVENT,http://www.wikidata.org/entity/Q595467,Canadian Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/career_golden_masters_event,Career Golden Masters,EVENT,http://www.wikidata.org/entity/Q56230268,Career Golden Masters,0.8,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/career_grand_slam_event,Career Grand Slam,EVENT,http://www.wikidata.org/entity/Q20747689,Career Grand Slam,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/career_super_slam_event,Career Super Slam,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/challenger_event,Challenger,EVENT,http://www.wikidata.org/entity/Q5068942,Challenger,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/challenger_oeiras_iii_event,Challenger Oeiras III,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/champions_dinner_event,Champions' Dinner,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Wimbledon_Championships
+http://example.org/tennis-kb/entity/championship_event,Championship,EVENT,http://www.wikidata.org/entity/Q1079023,championship,0.9,aligned,https://en.wikipedia.org/wiki/Roger_Federer
+http://example.org/tennis-kb/entity/championships_event,Championships,EVENT,http://www.wikidata.org/entity/Q1079023,championship,0.85,aligned,https://en.wikipedia.org/wiki/Wimbledon_Championships
+http://example.org/tennis-kb/entity/chennai_open_event,Chennai Open,EVENT,http://www.wikidata.org/entity/Q113997814,Chennai Open,0.9,aligned,https://en.wikipedia.org/wiki/Rafael_Nadal
+http://example.org/tennis-kb/entity/china_open_event,China Open,EVENT,http://www.wikidata.org/entity/Q121702,China Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/cincinnati_event,Cincinnati,EVENT,http://www.wikidata.org/entity/Q43196,Cincinnati,0.8,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/cincinnati_masters_event,Cincinnati Masters,EVENT,http://www.wikidata.org/entity/Q461834,Cincinnati Open,0.6,review,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/cincinnati_open_event,Cincinnati Open,EVENT,http://www.wikidata.org/entity/Q461834,Cincinnati Open,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/citi_open_event,Citi Open,EVENT,http://www.wikidata.org/entity/Q403782,2012 Citi Open,0.7,review,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/citi_open_semifinals_event,Citi Open Semifinals,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/city_finals_event,City Finals,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/cologne_double_event,Cologne Double,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/copa_gerdau_event,Copa Gerdau,EVENT,http://www.wikidata.org/entity/Q55630276,Porto Alegre Junior Championships,0.6,review,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/cup_event,Cup,EVENT,http://www.wikidata.org/entity/Q81727,cup,0.8,aligned,https://en.wikipedia.org/wiki/Wimbledon_Championships
+http://example.org/tennis-kb/entity/davis_cup_event,Davis Cup,EVENT,http://www.wikidata.org/entity/Q132377,Davis Cup,0.9,aligned,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/davis_cup_final_event,Davis Cup Final,EVENT,http://www.wikidata.org/entity/Q61732131,2019 Davis Cup Finals,0.6,review,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/davis_cup_finals_event,Davis Cup Finals,EVENT,http://www.wikidata.org/entity/Q61732131,2019 Davis Cup Finals,0.6,review,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/davis_cup_qualifiers_event,Davis Cup Qualifiers,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Alexander_Zverev
+http://example.org/tennis-kb/entity/doubles_event,Doubles,EVENT,http://www.wikidata.org/entity/Q1242708,doubles,0.8,aligned,https://en.wikipedia.org/wiki/Wimbledon_Championships
+http://example.org/tennis-kb/entity/dubai_event,Dubai,EVENT,http://www.wikidata.org/entity/Q612,Dubai,0.8,aligned,https://en.wikipedia.org/wiki/Roger_Federer
+http://example.org/tennis-kb/entity/dubai_tennis_championships_event,Dubai Tennis Championships,EVENT,http://www.wikidata.org/entity/Q299409,Dubai Tennis Championships,0.9,aligned,https://en.wikipedia.org/wiki/Novak_Djokovic
+http://example.org/tennis-kb/entity/erste_bank_open_event,Erste Bank Open,EVENT,http://www.wikidata.org/entity/Q300007,Erste Bank Open,0.9,aligned,https://en.wikipedia.org/wiki/Jannik_Sinner
+http://example.org/tennis-kb/entity/european_16_u_championships_event,European 16&U Championships,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/european_summer_cups_event,European Summer Cups,EVENT,,,0.0,not_found,https://en.wikipedia.org/wiki/Carlos_Alcaraz
+http://example.org/tennis-kb/entity/fifa_world_cup_final_event,FIFA World Cup Final,EVENT,http://www.wikidata.org/entity/Q20994333,FIFA World Cup final draw,0.6,review,https://en.wikipedia.org/wiki/Rafael_Nadal
